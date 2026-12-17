@@ -1,0 +1,16 @@
+[Unit]
+Description=Binance Futures Trading Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=azureuser
+WorkingDirectory=/home/azureuser/TradingBot
+ExecStart=/usr/bin/python3 /home/azureuser/TradingBot/app.py --headless --autostart
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

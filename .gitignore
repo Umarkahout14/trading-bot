@@ -1,0 +1,7 @@
+.env
+.secrets.json
+credentials.dpapi
+__pycache__/
+*.pyc
+positions_recovery.json
+trade_history.json
